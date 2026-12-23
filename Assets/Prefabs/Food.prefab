@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 9145470388940318063}
   - component: {fileID: 3885125695542202530}
   - component: {fileID: 8729034336120147820}
+  - component: {fileID: 5604095300323231028}
   m_Layer: 0
   m_Name: Food
   m_TagString: Untagged
@@ -103,4 +104,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c46da67c0bc210d4f9e9f1ddd6a1d435, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveForward
-  moveSpeed: 40
+  moveSpeed: 35
+--- !u!114 &5604095300323231028
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4540184600160386036}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ee3d4873ea08e348ae83c105a7b9815, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DestroyOutOfBound
+  topBound: 40
+  lowerBound: -20
